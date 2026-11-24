@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>Computer Science @ IIT Jodhpur · B.Tech 2024–2028</strong><br />
+  <strong>B.Tech in Computer Science and Engineering at IIT Jodhpur · 2024–2028</strong><br />
   Exploring systems, databases, and the details that make software work.
 </p>
 
