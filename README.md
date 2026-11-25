@@ -23,7 +23,7 @@
 - **What I build:** full-stack applications, resource-booking platforms, distributed storage systems, and algorithmic tools.
 - **Systems interests:** operating systems, database internals, consistency and replication, performance engineering, and computer architecture.
 - **Exploring:** reinforcement learning for systems optimization, FPGA-based low-latency computing, and local AI tooling.
-- **Open source:** contributing focused fixes and regression coverage to projects across Go, Python, and JavaScript ecosystems.
+- **Open source:** contributing focused fixes and regression coverage to projects across the Go, Python, and JavaScript ecosystems. [View my pull requests](https://github.com/pulls?q=is%3Apr+author%3AHarshil-1603).
 
 ## Tech stack
 
