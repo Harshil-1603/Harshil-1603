@@ -13,7 +13,7 @@
 <p align="center">
   <a href="#about-me">About</a> &nbsp;·&nbsp;
   <a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
-  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#github-activity">GitHub activity</a> &nbsp;·&nbsp;
   <a href="https://github.com/Harshil-1603?tab=repositories">All repositories</a>
 </p>
 
