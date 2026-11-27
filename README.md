@@ -59,7 +59,7 @@
 </p>
 
 <p align="center">
-  <sub>GitHub API data · <a href="./.github/workflows/contribution-dashboard.yml">automatic refresh every six hours</a> · <a href="https://github.com/Harshil-1603?tab=overview">official contribution history</a></sub>
+  <sub>GitHub API data · <a href="./.github/workflows/contribution-dashboard.yml">dashboard refresh workflow</a> (runs every six hours) · <a href="https://github.com/Harshil-1603?tab=overview">official contribution history</a></sub>
 </p>
 
 <details>
