@@ -64,5 +64,6 @@
 
 <details>
   <summary>How these statistics are counted</summary>
-  <p>PRs, merged PRs, open PRs, and issues come from GitHub search for the account's authorship; public repositories and received stars come from the account's public repository list. Contributions and counted commits use GitHub's official rolling-year contribution calendar; streaks are calculated from its daily totals (UTC). Private contributions depend on the permissions of the workflow token. These figures refresh every six hours, not on every profile visit.</p>
+  <p>GitHub search provides counts for authored pull requests and issues, including open and merged pull requests. The public repository list provides repository and star counts.</p>
+  <p>GitHub's rolling-year contribution calendar provides contribution and commit counts. Streaks use the calendar's daily UTC totals. Private contribution counts depend on the workflow token's permissions.</p>
 </details>
